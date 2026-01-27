@@ -67,5 +67,9 @@ return {
   	    require("nvim-tree").setup {}
   	  end,
 	},
+	{
+	    'nvim-lualine/lualine.nvim',
+	    dependencies = { 'nvim-tree/nvim-web-devicons' }
+	},
 
 }
